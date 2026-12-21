@@ -1,0 +1,58 @@
+film cssr - "Maturita_za_skolou_1973.mp4"
+
+odkaz na film
+https://sdilej.cz/35833725/maturita-za-skolou-1973.mp4
+tohle stahnout a pak prjmenovat na "Basnik.mp4"
+
+odkaz na screenhoty
+https://sdilej.cz/35833718/screenshoty-basnik.rar
+
+uz rovnou hotovy video ke stazeni
+https://sdilej.cz/35833720/spojene-basnik.mp4
+
+download ffmpeg.exe a mpv.exe
+https://sdilej.cz/35571915/ffmpeg-a-mpv-2.zip
+
+stranka filmu  na CSFD
+https://www.csfd.cz/film/877-maturita-za-skolou/prehled/
+
+
+00:04:35.840 00:05:30.160
+restaurace 1
+
+00:05:30.200 00:07:18.840
+restuarce 2
+
+00:00:40.080 00:00:41.760
+u domu
+
+00:00:36.920 00:00:40.040
+zuzana ticha
+
+00:00:41.800 00:01:49.760
+na ulici 1
+
+00:01:49.800 00:02:23.920
+na ulici 2
+
+00:02:28.240 00:04:01.760
+u zastavky
+
+00:07:39.960 00:08:05.760
+hospoda
+
+00:08:05.800 00:09:36.160
+hospoda gulas
+
+00:15:48.720 00:15:58.160
+zuzana ticha 2
+
+00:16:22.360 00:16:36.120
+zuzana ticha 3
+
+00:16:45.560 00:17:46.680
+ze byla tma
+
+00:17:59.560 00:18:40.680
+plameny
+
